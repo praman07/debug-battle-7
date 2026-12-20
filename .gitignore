@@ -4,6 +4,4 @@ client/dist
 .gitignore
 
 # environment files
-.env
-.env.*
 !.env.example
